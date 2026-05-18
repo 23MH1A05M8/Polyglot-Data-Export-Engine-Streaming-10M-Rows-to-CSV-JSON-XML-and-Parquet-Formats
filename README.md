@@ -81,38 +81,6 @@ export-engine
 
 GET /exports
 
----
-
-## Export CSV
-
-GET /exports/csv
-
----
-
-## Export JSON
-
-GET /exports/json
-
----
-
-## Export XML
-
-GET /exports/xml
-
----
-
-## Export Parquet
-
-GET /exports/parquet
-
----
-
-# API Endpoints
-
-## Get Database Records
-
-GET /exports
-
 Returns all database records in JSON format.
 
 ---
